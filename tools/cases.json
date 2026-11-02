@@ -181,5 +181,18 @@
       "place": "Deep Creek Lake, Maryland and New York City · 1953",
       "blurb": "In 1953 the CIA secretly dosed a bottle of Cointreau with LSD. Nine days later Army scientist Frank Olson went through a New York hotel window, and no one has ever been charged."
     }
+  },
+  "20": {
+    "slug": "setagaya-family-murders-unsolved",
+    "h1": "The Setagaya Murders: A Family, A Thief, and 25 Years Without Answers",
+    "seo_title": "The Setagaya Murders: Case File | Precision & Instinct",
+    "description": "A family of four was killed in Tokyo on the last night of 2000, and the killer left his clothes, blood and DNA. Robbery or rage? Clips from the Precision & Instinct debate.",
+    "og_image": "/img/20-the-setagaya-family-murders/evidence.jpg",
+    "feature": {
+      "img": "img/20-the-setagaya-family-murders/opening-poster.jpg",
+      "alt": "Animated: a two-story house at dusk beside a narrow lane with one upstairs window glowing amber, a chain-link fence and bare trees",
+      "place": "Setagaya, Tokyo · 2000",
+      "blurb": "On the last night of 2000 a family of four was killed in their Tokyo home. The killer stayed, left his clothes, his blood and his DNA, and 25 years later nobody knows who he is."
+    }
   }
 }
