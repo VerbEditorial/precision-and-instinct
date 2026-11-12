@@ -207,5 +207,18 @@
       "place": "Lake Bodom, Espoo, Finland · 1960",
       "blurb": "In 1960 four teenagers camped on a headland at Lake Bodom. Three were killed, and the survivor was tried 45 years later and acquitted. The case is still unsolved."
     }
+  },
+  "22": {
+    "slug": "cardinal-posadas-ocampo-killing-guadalajara",
+    "h1": "The Cardinal, the Cartel, and the Confusion: The Killing of Posadas Ocampo",
+    "seo_title": "The Killing of Cardinal Posadas Ocampo: Case File | Precision & Instinct",
+    "description": "Guadalajara airport, 1993: a cardinal shot at a meter, a mistaken-identity finding, and pages missing from the file. Clips from the Precision & Instinct debate.",
+    "og_image": "/img/22-the-killing-of-cardinal-posadas-ocampo/scene.jpg",
+    "feature": {
+      "img": "img/22-the-killing-of-cardinal-posadas-ocampo/opening-poster.jpg",
+      "alt": "A lone white sedan in an airport parking lot at dusk, its passenger door ajar",
+      "place": "Guadalajara airport, Mexico · 1993",
+      "blurb": "In 1993 gunmen fired into Cardinal Posadas Ocampo's car at the Guadalajara airport. Mexico's attorney general called it mistaken identity; Jalisco called it deliberate. No conviction has stood."
+    }
   }
 }
