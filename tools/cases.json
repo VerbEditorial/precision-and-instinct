@@ -220,5 +220,18 @@
       "place": "Guadalajara airport, Mexico · 1993",
       "blurb": "In 1993 gunmen fired into Cardinal Posadas Ocampo's car at the Guadalajara airport. Mexico's attorney general called it mistaken identity; Jalisco called it deliberate. No conviction has stood."
     }
+  },
+  "23": {
+    "slug": "monique-olivier-michel-fourniret-accomplice",
+    "h1": "Monique Olivier: The Keeper of the Secrets",
+    "seo_title": "Monique Olivier, Fourniret's Accomplice: Case File | Precision & Instinct",
+    "description": "A woman serving life leads investigators back into the Orne in 2026. Cooperation, or control? Clips from the Precision & Instinct debate over Monique Olivier.",
+    "og_image": "/img/23-monique-olivier/opening-poster.jpg",
+    "feature": {
+      "img": "img/23-monique-olivier/opening-poster.jpg",
+      "alt": "A frost-covered field at dawn in Normandy, a stone farmhouse on the right and three dark unmarked cars parked along the lane",
+      "place": "Saint-Christophe-le-Jajolet, Orne, France · 2026",
+      "blurb": "In February 2026 investigators took Monique Olivier, serving life as Michel Fourniret's accomplice, back to a house in the Orne. Her cooperation has led to answers and to an empty wood. Cooperation, or control?"
+    }
   }
 }
