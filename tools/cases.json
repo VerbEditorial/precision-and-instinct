@@ -1,237 +1,250 @@
 {
-  "01": {
-    "slug": "tamam-shud-somerton-man",
-    "h1": "Tamám Shud: The Somerton Man",
-    "seo_title": "Tamám Shud: The Somerton Man Case File | Precision & Instinct",
-    "description": "The Tamám Shud case: the Somerton Man, found on an Adelaide beach in 1948. Evidence, timeline and clips from the Precision & Instinct debate.",
-    "og_image": "/img/01-somerton-man/pocket-contents.jpg"
-  },
-  "02": {
-    "slug": "real-exorcist-roland-doe",
-    "h1": "The Real Exorcist: Roland Doe",
-    "seo_title": "The Real Exorcist: Roland Doe Case File | Precision & Instinct",
-    "description": "The 1949 exorcism of “Roland Doe”: a 13-year-old boy, a Ouija board and weeks of Catholic rites. Clips from the Precision & Instinct debate.",
-    "og_image": "/img/02-the-real-exorcist/evidence.jpg"
-  },
-  "03": {
-    "slug": "springfield-three",
-    "h1": "The Springfield Three",
-    "seo_title": "The Springfield Three Case File | Precision & Instinct",
-    "description": "Suzie Streeter, Stacy McCall and Sherrill Levitt vanished from a Springfield, Missouri home in June 1992. Clips from the Precision & Instinct debate.",
-    "og_image": "/img/03-the-springfield-three/evidence.jpg",
-    "h1_word_em": 7.3
-  },
-  "04": {
-    "slug": "black-dahlia-elizabeth-short",
-    "h1": "The Black Dahlia: Elizabeth Short",
-    "seo_title": "The Black Dahlia: Elizabeth Short Case File | Precision & Instinct",
-    "description": "Elizabeth Short was found in a Los Angeles vacant lot in January 1947. No one has been charged. Clips from the Precision & Instinct debate.",
-    "og_image": "/img/04-the-black-dahlia/scene.jpg"
-  },
-  "05": {
-    "slug": "boy-in-the-box-joseph-zarelli",
-    "h1": "The Boy in the Box: Joseph Zarelli",
-    "seo_title": "The Boy in the Box: Joseph Zarelli Case File | Precision & Instinct",
-    "description": "A boy found in a cardboard box in Philadelphia in 1957 stayed unnamed for 65 years. No one has been charged. Clips from the Precision & Instinct debate.",
-    "og_image": "/img/05-the-boy-in-the-box/scene.jpg"
-  },
-  "06": {
-    "slug": "pancho-villa-assassination",
-    "h1": "Pancho Villa Assassination: The Parral Ambush",
-    "seo_title": "Pancho Villa Assassination: The Parral Ambush Case File | Precision & Instinct",
-    "description": "Pancho Villa was shot dead in an ambush in Parral, Chihuahua, in 1923. Who sponsored it is still disputed. Clips from the Precision & Instinct debate.",
-    "og_image": "/img/06-pancho-villa-the-parral-ambush/hacienda.jpg",
-    "h1_word_em": 9.2
-  },
-  "07": {
-    "slug": "ethel-rosenberg-execution",
-    "h1": "Ethel Rosenberg Execution: The Typewriter",
-    "seo_title": "Ethel Rosenberg Execution: The Typewriter Case File | Precision & Instinct",
-    "description": "The 1953 execution of Ethel Rosenberg, and a typewriter story that first surfaced ten days before trial. Clips from the Precision & Instinct debate.",
-    "og_image": "/img/07-ethel-rosenberg-the-typewriter/evidence.jpg",
-    "h1_word_em": 7.2
-  },
-  "08": {
-    "slug": "bruno-llambrich-predateur-des-bois",
-    "h1": "Bruno Llambrich: Le Prédateur des Bois",
-    "seo_title": "Bruno Llambrich: Le Prédateur des Bois Case File | Precision & Instinct",
-    "description": "How a mail-order DNA kit and the FBI named “Le Prédateur des Bois” after more than a decade. Clips from the Precision & Instinct debate.",
-    "og_image": "/img/08-le-predateur-des-bois/evidence.jpg",
-    "h1_word_em": 6.8
-  },
-  "09": {
-    "slug": "kingsbury-run-torso-murders",
-    "h1": "The Mad Butcher of Kingsbury Run",
-    "seo_title": "The Mad Butcher of Kingsbury Run Case File | Precision & Instinct",
-    "description": "At least twelve bodies were left in Cleveland’s Kingsbury Run from 1934 to 1938. Eliot Ness never solved it. Clips from the Precision & Instinct debate.",
-    "og_image": "/img/09-the-mad-butcher-of-kingsbury-run/evidence.jpg",
-    "h1_word_em": 6.6
-  },
-  "10": {
-    "slug": "dag-hammarskjold-plane-crash",
-    "h1": "Dag Hammarskjöld: The Ndola Plane Crash",
-    "seo_title": "Dag Hammarskjöld: The Ndola Plane Crash Case File | Precision & Instinct",
-    "description": "A plane carrying the UN Secretary-General crashed in the Rhodesian bush in 1961. The UN’s inquiry is still open. Clips from the Precision & Instinct debate.",
-    "og_image": "/img/10-the-death-of-dag-hammarskjold/evidence.jpg",
-    "h1_word_em": 9.7
-  },
-  "11": {
-    "slug": "mack-ray-edwards-confessions",
-    "h1": "The Confessions of Mack Ray Edwards",
-    "seo_title": "The Confessions of Mack Ray Edwards Case File | Precision & Instinct",
-    "description": "In 1970 Mack Ray Edwards surrendered to Los Angeles police. He was convicted of three murders and claimed more. Clips from the Precision & Instinct debate.",
-    "og_image": "/img/11-the-confessions-of-mack-ray-edwards/evidence.jpg",
-    "h1_word_em": 7.9
-  },
-  "12": {
-    "slug": "gareth-williams-spy-in-a-bag",
-    "h1": "Spy in a Bag: The Death of Gareth Williams",
-    "seo_title": "Spy in a Bag: The Death of Gareth Williams Case File | Precision & Instinct",
-    "description": "GCHQ mathematician Gareth Williams was found in a padlocked holdall in his London flat in 2010. Still unsolved. Clips from the Precision & Instinct debate.",
-    "og_image": "/img/12-gareth-williams/holdall.jpg"
-  },
-  "13": {
-    "slug": "mad-gasser-of-mattoon",
-    "h1": "The Mad Gasser of Mattoon",
-    "seo_title": "The Mad Gasser of Mattoon Case File | Precision & Instinct",
-    "description": "In September 1944 a small Illinois town reported a mysterious gas attacker. Nobody was ever arrested. Clips from the Precision & Instinct debate.",
-    "og_image": "/img/13-the-mad-gasser-of-mattoon/opening.jpg",
-    "feature": {
-      "img": "img/13-the-mad-gasser-of-mattoon/opening.jpg",
-      "alt": "Illustration: a balled-up cloth, a skeleton key and a lipstick tube on weathered porch boards at night",
-      "place": "Mattoon, Illinois · 1944",
-      "blurb": "A small Illinois town reported a mysterious gas attacker in September 1944. Nobody was ever arrested, and one porch left physical evidence behind."
-    }
-  },
-  "14": {
-    "slug": "hall-mills-murders",
-    "h1": "The Hall–Mills Murders",
-    "seo_title": "The Hall–Mills Murders Case File | Precision & Instinct",
-    "description": "Two bodies under a crab apple tree in New Jersey, 1922. A family tried and acquitted in 1926. Clips from the Precision & Instinct debate.",
-    "og_image": "/img/14-the-hall-mills-murders/opening-poster.jpg",
-    "feature": {
-      "img": "img/14-the-hall-mills-murders/opening-poster.jpg",
-      "alt": "Animated archival photograph: four men stand in an overgrown New Jersey field looking at the ground while a fifth crouches to examine it",
-      "place": "New Brunswick, New Jersey · 1922",
-      "blurb": "A minister and a choir singer were found under a crab apple tree in 1922. A family was tried and acquitted four years later, and the case is still unsolved."
-    }
-  },
-  "15": {
-    "slug": "chicago-tylenol-murders",
-    "h1": "The Chicago Tylenol Murders",
-    "seo_title": "The Chicago Tylenol Murders Case File | Precision & Instinct",
-    "description": "Seven people died in 1982 after taking poisoned Tylenol, and no one has ever been charged. Clips from the Precision & Instinct debate.",
-    "og_image": "/img/15-the-chicago-tylenol-murders/evidence.jpg",
-    "feature": {
-      "img": "img/15-the-chicago-tylenol-murders/opening-poster.jpg",
-      "alt": "Animated archival-style photograph: a woman in a 1980s drugstore aisle sorts medicine boxes into a red basket in front of shelves of Tylenol and other pain relievers",
-      "place": "Chicago area, Illinois · 1982",
-      "blurb": "Seven people died in four days after taking Tylenol that someone had laced with cyanide. The recall came within weeks. No one was ever charged with the murders."
-    }
-  },
-  "16": {
-    "slug": "jimmy-hoffa-disappearance",
-    "h1": "The Disappearance of Jimmy Hoffa",
-    "seo_title": "The Disappearance of Jimmy Hoffa Case File | Precision & Instinct",
-    "description": "Jimmy Hoffa vanished from a Detroit-area parking lot in 1975 and no one has ever been charged. Clips from the Precision & Instinct debate.",
-    "og_image": "/img/16-the-disappearance-of-jimmy-hoffa/evidence.jpg",
-    "feature": {
-      "img": "img/16-the-disappearance-of-jimmy-hoffa/opening-poster.jpg",
-      "alt": "Animated archival photograph: cars pass the Machus Red Fox steakhouse in suburban Detroit in black and white",
-      "place": "Bloomfield Township, Michigan · 1975",
-      "blurb": "The most powerful labor leader in America left home for a lunch meeting on July 30, 1975, and was never seen again. No one has ever been charged."
-    },
-    "h1_word_em": 9.2
-  },
-  "17": {
-    "slug": "circleville-letters",
-    "h1": "The Circleville Letters",
-    "seo_title": "The Circleville Letters Case File | Precision & Instinct",
-    "description": "Anonymous letters terrorized Circleville, Ohio for years. A man went to prison for a booby trap, but who wrote them? Clips from the Precision & Instinct debate.",
-    "og_image": "/img/17-the-circleville-letters/evidence.jpg",
-    "feature": {
-      "img": "img/17-the-circleville-letters/opening-poster.jpg",
-      "alt": "Animated: a car slowly approaches a roadside post at a frozen Ohio crossroads and stops beside a blank board and small box",
-      "place": "Circleville, Ohio · 1977–1994",
-      "blurb": "For years anonymous letters poisoned a small Ohio town. A man went to prison for the booby trap that followed, but no one was ever charged with writing them."
-    }
-  },
-  "18": {
-    "slug": "texarkana-moonlight-murders",
-    "h1": "The Town That Dreaded Sundown",
-    "seo_title": "The Town That Dreaded Sundown: Texarkana Moonlight Murders Case File | Precision & Instinct",
-    "description": "Four attacks, five dead, one shirt with a faded collar name. Was the Texarkana Phantom one killer or two? Clips from the Precision & Instinct debate.",
-    "og_image": "/img/18-the-town-that-dreaded-sundown/evidence.jpg",
-    "feature": {
-      "img": "img/18-the-town-that-dreaded-sundown/opening-poster.jpg",
-      "alt": "Animated: a weathered farmhouse at night with glowing windows beside a snowy field under a moonlit sky",
-      "place": "Texarkana, Texas and Arkansas · 1946",
-      "blurb": "Four attacks in 1946 left five people dead around Texarkana. A tan work shirt and a witness who took her statement back sit at the center of the case against one man who was never charged."
-    }
-  },
-  "19": {
-    "slug": "frank-olson-death-mkultra",
-    "h1": "The Mysterious Death of Frank Olson: CIA, LSD, and a Hotel Window",
-    "seo_title": "The Mysterious Death of Frank Olson: Case File | Precision & Instinct",
-    "description": "The CIA dosed his drink with LSD, and nine days later he went through a hotel window. Did Frank Olson jump or was he pushed? Clips from the Precision & Instinct debate.",
-    "og_image": "/img/19-frank-olson-and-mkultra/evidence.jpg",
-    "feature": {
-      "img": "img/19-frank-olson-and-mkultra/opening-poster.jpg",
-      "alt": "Animated: a weathered wooden lodge at dusk beside a misty lake with one amber window glowing",
-      "place": "Deep Creek Lake, Maryland and New York City · 1953",
-      "blurb": "In 1953 the CIA secretly dosed a bottle of Cointreau with LSD. Nine days later Army scientist Frank Olson went through a New York hotel window, and no one has ever been charged."
-    }
-  },
-  "20": {
-    "slug": "setagaya-family-murders-unsolved",
-    "h1": "The Setagaya Murders: A Family, A Thief, and 25 Years Without Answers",
-    "seo_title": "The Setagaya Murders: Case File | Precision & Instinct",
-    "description": "A family of four was killed in Tokyo on the last night of 2000, and the killer left his clothes, blood and DNA. Robbery or rage? Clips from the Precision & Instinct debate.",
-    "og_image": "/img/20-the-setagaya-family-murders/evidence.jpg",
-    "feature": {
-      "img": "img/20-the-setagaya-family-murders/opening-poster.jpg",
-      "alt": "Animated: a two-story house at dusk beside a narrow lane with one upstairs window glowing amber, a chain-link fence and bare trees",
-      "place": "Setagaya, Tokyo · 2000",
-      "blurb": "On the last night of 2000 a family of four was killed in their Tokyo home. The killer stayed, left his clothes, his blood and his DNA, and 25 years later nobody knows who he is."
-    }
-  },
-  "21": {
-    "slug": "lake-bodom-murders-unsolved",
-    "h1": "The Enduring Mystery of Lake Bodom: Four Teenagers, One Survivor",
-    "seo_title": "The Enduring Mystery of Lake Bodom: Four Teenagers, One Survivor: Case File | Precision & Instinct",
-    "description": "Four teenagers, one tent, one survivor, and a trial 45 years later that ended in acquittal. Clips from the Precision & Instinct debate on the unsolved Lake Bodom murders.",
-    "og_image": "/img/21-the-lake-bodom-murders/scene.jpg",
-    "feature": {
-      "img": "img/21-the-lake-bodom-murders/opening-poster.jpg",
-      "alt": "The still water of a Finnish lake at dusk with a rocky shore and a thin band of light over the far treeline",
-      "place": "Lake Bodom, Espoo, Finland · 1960",
-      "blurb": "In 1960 four teenagers camped on a headland at Lake Bodom. Three were killed, and the survivor was tried 45 years later and acquitted. The case is still unsolved."
-    }
-  },
-  "22": {
-    "slug": "cardinal-posadas-ocampo-killing-guadalajara",
-    "h1": "The Cardinal, the Cartel, and the Confusion: The Killing of Posadas Ocampo",
-    "seo_title": "The Killing of Cardinal Posadas Ocampo: Case File | Precision & Instinct",
-    "description": "Guadalajara airport, 1993: a cardinal shot at a meter, a mistaken-identity finding, and pages missing from the file. Clips from the Precision & Instinct debate.",
-    "og_image": "/img/22-the-killing-of-cardinal-posadas-ocampo/opening-poster.jpg",
-    "feature": {
-      "img": "img/22-the-killing-of-cardinal-posadas-ocampo/opening-poster.jpg",
-      "alt": "A white sedan with bullet holes in a Guadalajara airport parking lot, onlookers gathered behind it, in a black-and-white press photograph",
-      "place": "Guadalajara airport, Mexico · 1993",
-      "blurb": "In 1993 gunmen fired into Cardinal Posadas Ocampo's car at the Guadalajara airport. Mexico's attorney general called it mistaken identity; Jalisco called it deliberate. No conviction has stood."
-    }
-  },
-  "23": {
-    "slug": "monique-olivier-michel-fourniret-accomplice",
-    "h1": "Monique Olivier: The Keeper of the Secrets",
-    "seo_title": "Monique Olivier, Fourniret's Accomplice: Case File | Precision & Instinct",
-    "description": "A woman serving life leads investigators back into the Orne in 2026. Cooperation, or control? Clips from the Precision & Instinct debate over Monique Olivier.",
-    "og_image": "/img/23-monique-olivier/opening-poster.jpg",
-    "feature": {
-      "img": "img/23-monique-olivier/opening-poster.jpg",
-      "alt": "A frost-covered field at dawn in Normandy, a stone farmhouse on the right and three dark unmarked cars parked along the lane",
-      "place": "Saint-Christophe-le-Jajolet, Orne, France · 2026",
-      "blurb": "In February 2026 investigators took Monique Olivier, serving life as Michel Fourniret's accomplice, back to a house in the Orne. Her cooperation has led to answers and to an empty wood. Cooperation, or control?"
-    }
+ "01": {
+  "slug": "tamam-shud-somerton-man",
+  "h1": "Tamám Shud: The Somerton Man",
+  "seo_title": "Tamám Shud: The Somerton Man Case File | Precision & Instinct",
+  "description": "The Tamám Shud case: the Somerton Man, found on an Adelaide beach in 1948. Evidence, timeline and clips from the Precision & Instinct debate.",
+  "og_image": "/img/01-somerton-man/pocket-contents.jpg"
+ },
+ "02": {
+  "slug": "real-exorcist-roland-doe",
+  "h1": "The Real Exorcist: Roland Doe",
+  "seo_title": "The Real Exorcist: Roland Doe Case File | Precision & Instinct",
+  "description": "The 1949 exorcism of “Roland Doe”: a 13-year-old boy, a Ouija board and weeks of Catholic rites. Clips from the Precision & Instinct debate.",
+  "og_image": "/img/02-the-real-exorcist/evidence.jpg"
+ },
+ "03": {
+  "slug": "springfield-three",
+  "h1": "The Springfield Three",
+  "seo_title": "The Springfield Three Case File | Precision & Instinct",
+  "description": "Suzie Streeter, Stacy McCall and Sherrill Levitt vanished from a Springfield, Missouri home in June 1992. Clips from the Precision & Instinct debate.",
+  "og_image": "/img/03-the-springfield-three/evidence.jpg",
+  "h1_word_em": 7.3
+ },
+ "04": {
+  "slug": "black-dahlia-elizabeth-short",
+  "h1": "The Black Dahlia: Elizabeth Short",
+  "seo_title": "The Black Dahlia: Elizabeth Short Case File | Precision & Instinct",
+  "description": "Elizabeth Short was found in a Los Angeles vacant lot in January 1947. No one has been charged. Clips from the Precision & Instinct debate.",
+  "og_image": "/img/04-the-black-dahlia/scene.jpg"
+ },
+ "05": {
+  "slug": "boy-in-the-box-joseph-zarelli",
+  "h1": "The Boy in the Box: Joseph Zarelli",
+  "seo_title": "The Boy in the Box: Joseph Zarelli Case File | Precision & Instinct",
+  "description": "A boy found in a cardboard box in Philadelphia in 1957 stayed unnamed for 65 years. No one has been charged. Clips from the Precision & Instinct debate.",
+  "og_image": "/img/05-the-boy-in-the-box/scene.jpg"
+ },
+ "06": {
+  "slug": "pancho-villa-assassination",
+  "h1": "Pancho Villa Assassination: The Parral Ambush",
+  "seo_title": "Pancho Villa Assassination: The Parral Ambush Case File | Precision & Instinct",
+  "description": "Pancho Villa was shot dead in an ambush in Parral, Chihuahua, in 1923. Who sponsored it is still disputed. Clips from the Precision & Instinct debate.",
+  "og_image": "/img/06-pancho-villa-the-parral-ambush/hacienda.jpg",
+  "h1_word_em": 9.2
+ },
+ "07": {
+  "slug": "ethel-rosenberg-execution",
+  "h1": "Ethel Rosenberg Execution: The Typewriter",
+  "seo_title": "Ethel Rosenberg Execution: The Typewriter Case File | Precision & Instinct",
+  "description": "The 1953 execution of Ethel Rosenberg, and a typewriter story that first surfaced ten days before trial. Clips from the Precision & Instinct debate.",
+  "og_image": "/img/07-ethel-rosenberg-the-typewriter/evidence.jpg",
+  "h1_word_em": 7.2
+ },
+ "08": {
+  "slug": "bruno-llambrich-predateur-des-bois",
+  "h1": "Bruno Llambrich: Le Prédateur des Bois",
+  "seo_title": "Bruno Llambrich: Le Prédateur des Bois Case File | Precision & Instinct",
+  "description": "How a mail-order DNA kit and the FBI named “Le Prédateur des Bois” after more than a decade. Clips from the Precision & Instinct debate.",
+  "og_image": "/img/08-le-predateur-des-bois/evidence.jpg",
+  "h1_word_em": 6.8
+ },
+ "09": {
+  "slug": "kingsbury-run-torso-murders",
+  "h1": "The Mad Butcher of Kingsbury Run",
+  "seo_title": "The Mad Butcher of Kingsbury Run Case File | Precision & Instinct",
+  "description": "At least twelve bodies were left in Cleveland’s Kingsbury Run from 1934 to 1938. Eliot Ness never solved it. Clips from the Precision & Instinct debate.",
+  "og_image": "/img/09-the-mad-butcher-of-kingsbury-run/evidence.jpg",
+  "h1_word_em": 6.6
+ },
+ "10": {
+  "slug": "dag-hammarskjold-plane-crash",
+  "h1": "Dag Hammarskjöld: The Ndola Plane Crash",
+  "seo_title": "Dag Hammarskjöld: The Ndola Plane Crash Case File | Precision & Instinct",
+  "description": "A plane carrying the UN Secretary-General crashed in the Rhodesian bush in 1961. The UN’s inquiry is still open. Clips from the Precision & Instinct debate.",
+  "og_image": "/img/10-the-death-of-dag-hammarskjold/evidence.jpg",
+  "h1_word_em": 9.7
+ },
+ "11": {
+  "slug": "mack-ray-edwards-confessions",
+  "h1": "The Confessions of Mack Ray Edwards",
+  "seo_title": "The Confessions of Mack Ray Edwards Case File | Precision & Instinct",
+  "description": "In 1970 Mack Ray Edwards surrendered to Los Angeles police. He was convicted of three murders and claimed more. Clips from the Precision & Instinct debate.",
+  "og_image": "/img/11-the-confessions-of-mack-ray-edwards/evidence.jpg",
+  "h1_word_em": 7.9
+ },
+ "12": {
+  "slug": "gareth-williams-spy-in-a-bag",
+  "h1": "Spy in a Bag: The Death of Gareth Williams",
+  "seo_title": "Spy in a Bag: The Death of Gareth Williams Case File | Precision & Instinct",
+  "description": "GCHQ mathematician Gareth Williams was found in a padlocked holdall in his London flat in 2010. Still unsolved. Clips from the Precision & Instinct debate.",
+  "og_image": "/img/12-gareth-williams/holdall.jpg"
+ },
+ "13": {
+  "slug": "mad-gasser-of-mattoon",
+  "h1": "The Mad Gasser of Mattoon",
+  "seo_title": "The Mad Gasser of Mattoon Case File | Precision & Instinct",
+  "description": "In September 1944 a small Illinois town reported a mysterious gas attacker. Nobody was ever arrested. Clips from the Precision & Instinct debate.",
+  "og_image": "/img/13-the-mad-gasser-of-mattoon/opening.jpg",
+  "feature": {
+   "img": "img/13-the-mad-gasser-of-mattoon/opening.jpg",
+   "alt": "Illustration: a balled-up cloth, a skeleton key and a lipstick tube on weathered porch boards at night",
+   "place": "Mattoon, Illinois · 1944",
+   "blurb": "A small Illinois town reported a mysterious gas attacker in September 1944. Nobody was ever arrested, and one porch left physical evidence behind."
   }
+ },
+ "14": {
+  "slug": "hall-mills-murders",
+  "h1": "The Hall–Mills Murders",
+  "seo_title": "The Hall–Mills Murders Case File | Precision & Instinct",
+  "description": "Two bodies under a crab apple tree in New Jersey, 1922. A family tried and acquitted in 1926. Clips from the Precision & Instinct debate.",
+  "og_image": "/img/14-the-hall-mills-murders/opening-poster.jpg",
+  "feature": {
+   "img": "img/14-the-hall-mills-murders/opening-poster.jpg",
+   "alt": "Animated archival photograph: four men stand in an overgrown New Jersey field looking at the ground while a fifth crouches to examine it",
+   "place": "New Brunswick, New Jersey · 1922",
+   "blurb": "A minister and a choir singer were found under a crab apple tree in 1922. A family was tried and acquitted four years later, and the case is still unsolved."
+  }
+ },
+ "15": {
+  "slug": "chicago-tylenol-murders",
+  "h1": "The Chicago Tylenol Murders",
+  "seo_title": "The Chicago Tylenol Murders Case File | Precision & Instinct",
+  "description": "Seven people died in 1982 after taking poisoned Tylenol, and no one has ever been charged. Clips from the Precision & Instinct debate.",
+  "og_image": "/img/15-the-chicago-tylenol-murders/evidence.jpg",
+  "feature": {
+   "img": "img/15-the-chicago-tylenol-murders/opening-poster.jpg",
+   "alt": "Animated archival-style photograph: a woman in a 1980s drugstore aisle sorts medicine boxes into a red basket in front of shelves of Tylenol and other pain relievers",
+   "place": "Chicago area, Illinois · 1982",
+   "blurb": "Seven people died in four days after taking Tylenol that someone had laced with cyanide. The recall came within weeks. No one was ever charged with the murders."
+  }
+ },
+ "16": {
+  "slug": "jimmy-hoffa-disappearance",
+  "h1": "The Disappearance of Jimmy Hoffa",
+  "seo_title": "The Disappearance of Jimmy Hoffa Case File | Precision & Instinct",
+  "description": "Jimmy Hoffa vanished from a Detroit-area parking lot in 1975 and no one has ever been charged. Clips from the Precision & Instinct debate.",
+  "og_image": "/img/16-the-disappearance-of-jimmy-hoffa/evidence.jpg",
+  "feature": {
+   "img": "img/16-the-disappearance-of-jimmy-hoffa/opening-poster.jpg",
+   "alt": "Animated archival photograph: cars pass the Machus Red Fox steakhouse in suburban Detroit in black and white",
+   "place": "Bloomfield Township, Michigan · 1975",
+   "blurb": "The most powerful labor leader in America left home for a lunch meeting on July 30, 1975, and was never seen again. No one has ever been charged."
+  },
+  "h1_word_em": 9.2
+ },
+ "17": {
+  "slug": "circleville-letters",
+  "h1": "The Circleville Letters",
+  "seo_title": "The Circleville Letters Case File | Precision & Instinct",
+  "description": "Anonymous letters terrorized Circleville, Ohio for years. A man went to prison for a booby trap, but who wrote them? Clips from the Precision & Instinct debate.",
+  "og_image": "/img/17-the-circleville-letters/evidence.jpg",
+  "feature": {
+   "img": "img/17-the-circleville-letters/opening-poster.jpg",
+   "alt": "Animated: a car slowly approaches a roadside post at a frozen Ohio crossroads and stops beside a blank board and small box",
+   "place": "Circleville, Ohio · 1977–1994",
+   "blurb": "For years anonymous letters poisoned a small Ohio town. A man went to prison for the booby trap that followed, but no one was ever charged with writing them."
+  }
+ },
+ "18": {
+  "slug": "texarkana-moonlight-murders",
+  "h1": "The Town That Dreaded Sundown",
+  "seo_title": "The Town That Dreaded Sundown: Texarkana Moonlight Murders Case File | Precision & Instinct",
+  "description": "Four attacks, five dead, one shirt with a faded collar name. Was the Texarkana Phantom one killer or two? Clips from the Precision & Instinct debate.",
+  "og_image": "/img/18-the-town-that-dreaded-sundown/evidence.jpg",
+  "feature": {
+   "img": "img/18-the-town-that-dreaded-sundown/opening-poster.jpg",
+   "alt": "Animated: a weathered farmhouse at night with glowing windows beside a snowy field under a moonlit sky",
+   "place": "Texarkana, Texas and Arkansas · 1946",
+   "blurb": "Four attacks in 1946 left five people dead around Texarkana. A tan work shirt and a witness who took her statement back sit at the center of the case against one man who was never charged."
+  }
+ },
+ "19": {
+  "slug": "frank-olson-death-mkultra",
+  "h1": "The Mysterious Death of Frank Olson: CIA, LSD, and a Hotel Window",
+  "seo_title": "The Mysterious Death of Frank Olson: Case File | Precision & Instinct",
+  "description": "The CIA dosed his drink with LSD, and nine days later he went through a hotel window. Did Frank Olson jump or was he pushed? Clips from the Precision & Instinct debate.",
+  "og_image": "/img/19-frank-olson-and-mkultra/evidence.jpg",
+  "feature": {
+   "img": "img/19-frank-olson-and-mkultra/opening-poster.jpg",
+   "alt": "Animated: a weathered wooden lodge at dusk beside a misty lake with one amber window glowing",
+   "place": "Deep Creek Lake, Maryland and New York City · 1953",
+   "blurb": "In 1953 the CIA secretly dosed a bottle of Cointreau with LSD. Nine days later Army scientist Frank Olson went through a New York hotel window, and no one has ever been charged."
+  }
+ },
+ "20": {
+  "slug": "setagaya-family-murders-unsolved",
+  "h1": "The Setagaya Murders: A Family, A Thief, and 25 Years Without Answers",
+  "seo_title": "The Setagaya Murders: Case File | Precision & Instinct",
+  "description": "A family of four was killed in Tokyo on the last night of 2000, and the killer left his clothes, blood and DNA. Robbery or rage? Clips from the Precision & Instinct debate.",
+  "og_image": "/img/20-the-setagaya-family-murders/evidence.jpg",
+  "feature": {
+   "img": "img/20-the-setagaya-family-murders/opening-poster.jpg",
+   "alt": "Animated: a two-story house at dusk beside a narrow lane with one upstairs window glowing amber, a chain-link fence and bare trees",
+   "place": "Setagaya, Tokyo · 2000",
+   "blurb": "On the last night of 2000 a family of four was killed in their Tokyo home. The killer stayed, left his clothes, his blood and his DNA, and 25 years later nobody knows who he is."
+  }
+ },
+ "21": {
+  "slug": "lake-bodom-murders-unsolved",
+  "h1": "The Enduring Mystery of Lake Bodom: Four Teenagers, One Survivor",
+  "seo_title": "The Enduring Mystery of Lake Bodom: Four Teenagers, One Survivor: Case File | Precision & Instinct",
+  "description": "Four teenagers, one tent, one survivor, and a trial 45 years later that ended in acquittal. Clips from the Precision & Instinct debate on the unsolved Lake Bodom murders.",
+  "og_image": "/img/21-the-lake-bodom-murders/scene.jpg",
+  "feature": {
+   "img": "img/21-the-lake-bodom-murders/opening-poster.jpg",
+   "alt": "The still water of a Finnish lake at dusk with a rocky shore and a thin band of light over the far treeline",
+   "place": "Lake Bodom, Espoo, Finland · 1960",
+   "blurb": "In 1960 four teenagers camped on a headland at Lake Bodom. Three were killed, and the survivor was tried 45 years later and acquitted. The case is still unsolved."
+  }
+ },
+ "22": {
+  "slug": "cardinal-posadas-ocampo-killing-guadalajara",
+  "h1": "The Cardinal, the Cartel, and the Confusion: The Killing of Posadas Ocampo",
+  "seo_title": "The Killing of Cardinal Posadas Ocampo: Case File | Precision & Instinct",
+  "description": "Guadalajara airport, 1993: a cardinal shot at a meter, a mistaken-identity finding, and pages missing from the file. Clips from the Precision & Instinct debate.",
+  "og_image": "/img/22-the-killing-of-cardinal-posadas-ocampo/opening-poster.jpg",
+  "feature": {
+   "img": "img/22-the-killing-of-cardinal-posadas-ocampo/opening-poster.jpg",
+   "alt": "A white sedan with bullet holes in a Guadalajara airport parking lot, onlookers gathered behind it, in a black-and-white press photograph",
+   "place": "Guadalajara airport, Mexico · 1993",
+   "blurb": "In 1993 gunmen fired into Cardinal Posadas Ocampo's car at the Guadalajara airport. Mexico's attorney general called it mistaken identity; Jalisco called it deliberate. No conviction has stood."
+  }
+ },
+ "23": {
+  "slug": "monique-olivier-michel-fourniret-accomplice",
+  "h1": "Monique Olivier: The Keeper of the Secrets",
+  "seo_title": "Monique Olivier, Fourniret's Accomplice: Case File | Precision & Instinct",
+  "description": "A woman serving life leads investigators back into the Orne in 2026. Cooperation, or control? Clips from the Precision & Instinct debate over Monique Olivier.",
+  "og_image": "/img/23-monique-olivier/opening-poster.jpg",
+  "feature": {
+   "img": "img/23-monique-olivier/opening-poster.jpg",
+   "alt": "A frost-covered field at dawn in Normandy, a stone farmhouse on the right and three dark unmarked cars parked along the lane",
+   "place": "Saint-Christophe-le-Jajolet, Orne, France · 2026",
+   "blurb": "In February 2026 investigators took Monique Olivier, serving life as Michel Fourniret's accomplice, back to a house in the Orne. Her cooperation has led to answers and to an empty wood. Cooperation, or control?"
+  }
+ },
+ "24": {
+  "slug": "lost-colony-of-roanoke-croatoan-case-file",
+  "h1": "The Lost Colony of Roanoke: Clues, Theories, and Unanswered Questions",
+  "seo_title": "The Lost Colony of Roanoke Case File | Precision & Instinct",
+  "description": "CROATOAN, no cross, and 117 colonists gone. A hidden fort on a map, digs on Hatteras and a secondhand Jamestown account. Clips from the Precision & Instinct debate.",
+  "og_image": "/img/24-the-lost-colony-of-roanoke/scene.jpg",
+  "feature": {
+   "img": "img/24-the-lost-colony-of-roanoke/scene.jpg",
+   "alt": "A high palisade of timber posts at the edge of a sandy clearing, the flattened ground of dismantled houses in front of it",
+   "place": "Roanoke Island, North Carolina · 1590",
+   "blurb": "In August 1590 John White came ashore to find his colony gone, the houses taken down and one word carved on a post: CROATOAN, with no cross. Scattered inland, taken in on Hatteras, or told where they went?"
+  }
+ }
 }
