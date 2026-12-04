@@ -168,7 +168,11 @@ def build_page(num, eps, hashes, blocks, cfg, urls, released_nums, preview, conf
     block = re.sub(r'^<div id="view-case[^"]*" class="case-view" data-hash="[^"]*" hidden>', '<main id="case" class="case-view">', block, count=1)
     block = re.sub(r"</div>$", "</main>", block)
     # the headline leads with the term people search for
-    block, n = re.subn(r"<h1>.*?</h1>", "<h1>%s</h1>" % html.escape(c["h1"], quote=False), block, count=1, flags=re.S)
+    h1_html = html.escape(c["h1"], quote=False)
+    if c.get("h1_sub_half") and ": " in c["h1"]:
+        a, b = c["h1"].split(": ", 1)
+        h1_html = '%s:<span class="h1-sub"> %s</span>' % (html.escape(a, quote=False), html.escape(b, quote=False))
+    block, n = re.subn(r"<h1>.*?</h1>", lambda m: "<h1>%s</h1>" % h1_html, block, count=1, flags=re.S)
     if n != 1:
         die("no <h1> in case %s" % num)
     block = rootify(block, prefix)
