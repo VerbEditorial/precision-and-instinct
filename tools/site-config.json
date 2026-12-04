@@ -8,5 +8,11 @@
     "live": true,
     "mailerlite_account_id": "2691072",
     "mailerlite_form_id": "200865567756780744"
+  },
+  "audience_chat": {
+    "enabled": true,
+    "token": "9P9Ce9k_t6nZA00f",
+    "position": "left",
+    "theme": "dark"
   }
 }
