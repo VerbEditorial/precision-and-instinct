@@ -275,8 +275,8 @@ def audience_chat_html(conf, preview):
         die("audience_chat.enabled is true but audience_chat.token in tools/site-config.json is missing or malformed")
     pos = "left" if ac.get("position", "left") == "left" else "right"
     theme = ac.get("theme", "dark") if ac.get("theme", "dark") in ("light", "dark", "auto") else "dark"
-    css = ("<style>.cmc-launcher{background:#B8522C!important;color:#f2efe9!important;width:48px!important;height:48px!important;"
-           "min-width:0!important;padding:0!important;border-radius:50%!important;box-shadow:0 2px 10px rgba(0,0,0,.5)!important}"
+    css = ("<style>.cmc-launcher{background:#B8522C!important;color:#f2efe9!important;width:auto!important;height:44px!important;"
+           "min-width:0!important;padding:0 18px!important;border-radius:999px!important;box-shadow:0 2px 10px rgba(0,0,0,.5)!important}"
            ".cmc-panel{width:340px!important;max-width:calc(100vw - 40px)!important;height:460px!important;max-height:60vh!important;border-radius:10px!important}</style>\n")
     # The widget is only requested after the reader scrolls past the opening screen, so it never sits on the hero image.
     loader = ('<script>(function(){var done=false;function add(){if(done)return;done=true;window.removeEventListener("scroll",chk);'
