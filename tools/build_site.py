@@ -277,7 +277,7 @@ def audience_chat_html(conf, preview):
     theme = ac.get("theme", "dark") if ac.get("theme", "dark") in ("light", "dark", "auto") else "dark"
     css = ("<style>.cmc-launcher{background:#B8522C!important;color:#f2efe9!important;width:48px!important;height:48px!important;"
            "min-width:0!important;padding:0!important;border-radius:50%!important;box-shadow:0 2px 10px rgba(0,0,0,.5)!important}"
-           ".cmc-panel{width:340px!important;height:460px!important;max-height:60vh!important;border-radius:10px!important}</style>\n")
+           ".cmc-panel{width:340px!important;max-width:calc(100vw - 40px)!important;height:460px!important;max-height:60vh!important;border-radius:10px!important}</style>\n")
     # The widget is only requested after the reader scrolls past the opening screen, so it never sits on the hero image.
     loader = ('<script>(function(){var done=false;function add(){if(done)return;done=true;window.removeEventListener("scroll",chk);'
               'var s=document.createElement("script");s.src="https://app.castmagic.io/audience/widget.js";'
