@@ -275,9 +275,16 @@ def audience_chat_html(conf, preview):
         die("audience_chat.enabled is true but audience_chat.token in tools/site-config.json is missing or malformed")
     pos = "left" if ac.get("position", "left") == "left" else "right"
     theme = ac.get("theme", "dark") if ac.get("theme", "dark") in ("light", "dark", "auto") else "dark"
-    return ('<!-- "Ask Precision & Instinct": answers only from the episodes (Castmagic Audience Chat) -->\n'
-            '<script src="https://app.castmagic.io/audience/widget.js" data-castmagic-chat="%s" '
-            'data-position="%s" data-theme="%s" async></script>\n' % (token, pos, theme))
+    css = ("<style>.cmc-launcher{background:#B8522C!important;color:#f2efe9!important;width:48px!important;height:48px!important;"
+           "min-width:0!important;padding:0!important;border-radius:50%!important;box-shadow:0 2px 10px rgba(0,0,0,.5)!important}"
+           ".cmc-panel{width:340px!important;height:460px!important;max-height:60vh!important;border-radius:10px!important}</style>\n")
+    # The widget is only requested after the reader scrolls past the opening screen, so it never sits on the hero image.
+    loader = ('<script>(function(){var done=false;function add(){if(done)return;done=true;window.removeEventListener("scroll",chk);'
+              'var s=document.createElement("script");s.src="https://app.castmagic.io/audience/widget.js";'
+              's.setAttribute("data-castmagic-chat","%s");s.setAttribute("data-position","%s");s.setAttribute("data-theme","%s");s.async=true;'
+              'document.body.appendChild(s);}function chk(){if(window.scrollY>window.innerHeight*0.9)add();}'
+              'window.addEventListener("scroll",chk,{passive:true});chk();})();</script>\n' % (token, pos, theme))
+    return ('<!-- "Ask Precision & Instinct": answers only from the episodes (Castmagic Audience Chat); appears after the opening screen -->\n' + css + loader)
 
 
 def footer_lines(prefix, preview):
