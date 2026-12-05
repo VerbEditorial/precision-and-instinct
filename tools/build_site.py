@@ -278,13 +278,9 @@ def audience_chat_html(conf, preview):
     css = ("<style>.cmc-launcher{background:#B8522C!important;color:#f2efe9!important;width:auto!important;height:44px!important;"
            "min-width:0!important;padding:0 18px!important;border-radius:999px!important;box-shadow:0 2px 10px rgba(0,0,0,.5)!important}"
            ".cmc-panel{width:340px!important;max-width:calc(100vw - 40px)!important;height:460px!important;max-height:60vh!important;border-radius:10px!important}</style>\n")
-    # The widget is only requested after the reader scrolls past the opening screen, so it never sits on the hero image.
-    loader = ('<script>(function(){var done=false;function add(){if(done)return;done=true;window.removeEventListener("scroll",chk);'
-              'var s=document.createElement("script");s.src="https://app.castmagic.io/audience/widget.js";'
-              's.setAttribute("data-castmagic-chat","%s");s.setAttribute("data-position","%s");s.setAttribute("data-theme","%s");s.async=true;'
-              'document.body.appendChild(s);}function chk(){if(window.scrollY>window.innerHeight*0.9)add();}'
-              'window.addEventListener("scroll",chk,{passive:true});chk();})();</script>\n' % (token, pos, theme))
-    return ('<!-- "Ask Precision & Instinct": answers only from the episodes (Castmagic Audience Chat); appears after the opening screen -->\n' + css + loader)
+    loader = ('<script src="https://app.castmagic.io/audience/widget.js" data-castmagic-chat="%s" '
+              'data-position="%s" data-theme="%s" async></script>\n' % (token, pos, theme))
+    return ('<!-- "Ask Precision & Instinct": answers only from the episodes (Castmagic Audience Chat) -->\n' + css + loader)
 
 
 def footer_lines(prefix, preview):
