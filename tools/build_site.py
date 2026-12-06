@@ -240,7 +240,7 @@ def build_page(num, eps, hashes, blocks, cfg, urls, released_nums, preview, conf
 
 {case_nav}
 """
-    extra_scripts = ('<script src="%sassets/signup.js"></script>\n' % prefix if form else "") + ('<script src="%sassets/track.js"></script>\n' % prefix if (conf["plausible"].get("enabled") and not preview) else "")
+    extra_scripts = ('<script src="%sassets/signup.js"></script>\n' % prefix if form else "") + ('<script src="%sassets/track.js"></script>\n' % prefix if (conf["plausible"].get("enabled") and not preview) else "") + audience_chat_html(conf, preview)
     tail = f"""
 
 <div class="sound" id="sound">
@@ -262,6 +262,25 @@ def build_page(num, eps, hashes, blocks, cfg, urls, released_nums, preview, conf
 COPYRIGHT = "\u00a9 2026 Verb Editorial LLC. All rights reserved."
 DISCLOSURE = "The hosts are fictional characters created by Verb Editorial, with AI-generated voices designed specifically for each one. Each episode is researched and written with AI assistance, then fact-checked, edited, and produced by a human team."
 TAPLINK_RE = re.compile(r'<a\b([^>]*?)href="(https://(?:precisionandinstinct\.taplink\.bio|rss\.com/podcasts/precision-instinct/[^"]*))"([^>]*)>')
+
+
+def audience_chat_html(conf, preview):
+    """The 'Ask Precision & Instinct' chatbot (Castmagic Audience Chat). Case pages only, live site only.
+    It sits in the bottom-LEFT corner because the sound and support buttons hold the bottom-right."""
+    ac = conf.get("audience_chat") or {}
+    if preview or not ac.get("enabled"):
+        return ""
+    token = ac.get("token", "")
+    if not re.fullmatch(r"[A-Za-z0-9_-]+", token):
+        die("audience_chat.enabled is true but audience_chat.token in tools/site-config.json is missing or malformed")
+    pos = "left" if ac.get("position", "left") == "left" else "right"
+    theme = ac.get("theme", "dark") if ac.get("theme", "dark") in ("light", "dark", "auto") else "dark"
+    css = ("<style>.cmc-launcher{background:#B8522C!important;color:#f2efe9!important;width:auto!important;height:44px!important;"
+           "min-width:0!important;padding:0 18px!important;border-radius:999px!important;box-shadow:0 2px 10px rgba(0,0,0,.5)!important}"
+           ".cmc-panel{width:340px!important;max-width:calc(100vw - 40px)!important;height:460px!important;max-height:60vh!important;border-radius:10px!important}</style>\n")
+    loader = ('<script src="https://app.castmagic.io/audience/widget.js" data-castmagic-chat="%s" '
+              'data-position="%s" data-theme="%s" async></script>\n' % (token, pos, theme))
+    return ('<!-- "Ask Precision & Instinct": answers only from the episodes (Castmagic Audience Chat) -->\n' + css + loader)
 
 
 def footer_lines(prefix, preview):
@@ -580,10 +599,10 @@ PRIVACY_BODY = """<main class="legal" id="main">
   <span class="kicker">Privacy</span>
   <h1>What we collect, and why</h1>
   <p class="lede">Short version: we keep very little. Your email address if you join the Sunday email, and anonymous visit counts.</p>
-  <p class="updated">Last updated October 2026</p>
+  <p class="updated">Last updated December 2026</p>
 
   <h2>Your email address</h2>
-  <p>If you sign up for the Sunday email, we collect the email address you type in. That is the only personal information this site asks for. The signup is run through MailerLite, our email service, which stores the list and sends the emails for us.</p>
+  <p>If you sign up for the Sunday email, we collect the email address you type in. The signup is run through MailerLite, our email service, which stores the list and sends the emails for us.</p>
   <p>MailerLite also records whether emails are opened and which links are clicked, and may record when and from where you signed up.</p>
   <p>We use your address to send you the Sunday email about each new case file, and for nothing else. We do not sell it.</p>
 
@@ -591,13 +610,17 @@ PRIVACY_BODY = """<main class="legal" id="main">
   <p>We count visits with Plausible Analytics, a privacy-focused service. It does not use cookies and does not collect personal data about visitors. We see things like which pages are read, which country visits come from, and which site sent a visitor.</p>
   <p>We also count clicks on the "Where to listen", "Hear the whole debate" and "Support the show" links, so we know whether the site is sending people to the episodes and to the support page. These are counts, not records of who clicked.</p>
 
+  <h2>The "Ask Precision &amp; Instinct" chat</h2>
+  <p>Each case file page has a chat button in the bottom-left corner. It answers questions using only what was said in our episodes. It is run by Castmagic, the service we use to transcribe the show.</p>
+  <p>If you use it, the questions you type, the page you asked from, and a random ID stored in your browser (so a conversation can continue) go to Castmagic. We can read those conversations, and we use them to learn what listeners want to know. If the chat ever asks for your email address, giving it is optional; we would use it only to reply to you, and you can ask us to delete it. Please don't type anything private into the chat.</p>
+
   <h2>Unsubscribing</h2>
   <p>Every email we send has an unsubscribe link at the bottom. Click it and you are off the list. If you would rather have your address deleted, write to us at the address below and we will remove it.</p>
 
   <h2>Other services you may meet</h2>
   <ul>
     <li>The site is hosted on GitHub Pages. Like any web host, it receives your IP address when your browser loads a page.</li>
-    <li>The episode player on each case page comes from RSS.com, the "Where to listen" page is on Taplink, and the support page is on Ko-fi. When you use them you are on their sites, under their own privacy policies.</li>
+    <li>The episode player on each case page comes from RSS.com, the "Where to listen" page is on Taplink, the support page is on Ko-fi, and the chat on case file pages is run by Castmagic. When you use them you are on their sites, under their own privacy policies.</li>
   </ul>
 
   <h2>Contact</h2>

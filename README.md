@@ -64,6 +64,14 @@ No case text, clips, audio paths, case art or links to a case page. Unreleased e
 - Old `/#case-slug` links forward to the new case page (a small script in the home page head, built from the case map).
 - `sitemap.xml` lists the home page and every case page; `robots.txt` points to it and blocks `/tools/`.
 
+## "Ask Precision & Instinct" chat (Castmagic)
+
+Every live case page carries Castmagic's Audience Chat bubble, in the bottom-**left** corner (the sound and support
+buttons hold the bottom-right). It answers only from the transcribed episodes in Castmagic. Settings are in
+`tools/site-config.json` under `audience_chat` (`enabled`, `token`, `position`, `theme`); set `enabled` to `false` and
+rebuild to take it off. Previews, the home page and the privacy page never carry it. The bot's name, welcome message and
+suggested questions are edited in Castmagic, not here. The privacy page describes what it sends to Castmagic.
+
 ## Analytics (Plausible)
 
 The site's own Plausible snippet (script `pa-dbfu7oZwXJ6ainhEHEad1.js`) is added to every live page by the build, using `tools/site-config.json` (`plausible.script_src`). Previews never carry it. Outbound-link and tagged-event tracking are switched on in Plausible's site settings, not in our code. Goals:
