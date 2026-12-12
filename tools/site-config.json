@@ -10,7 +10,7 @@
     "mailerlite_form_id": "200865567756780744"
   },
   "audience_chat": {
-    "enabled": true,
+    "enabled": false,
     "token": "9P9Ce9k_t6nZA00f",
     "position": "left",
     "theme": "dark"

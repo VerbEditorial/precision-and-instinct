@@ -610,17 +610,13 @@ PRIVACY_BODY = """<main class="legal" id="main">
   <p>We count visits with Plausible Analytics, a privacy-focused service. It does not use cookies and does not collect personal data about visitors. We see things like which pages are read, which country visits come from, and which site sent a visitor.</p>
   <p>We also count clicks on the "Where to listen", "Hear the whole debate" and "Support the show" links, so we know whether the site is sending people to the episodes and to the support page. These are counts, not records of who clicked.</p>
 
-  <h2>The "Ask Precision &amp; Instinct" chat</h2>
-  <p>Each case file page has a chat button in the bottom-left corner. It answers questions using only what was said in our episodes. It is run by Castmagic, the service we use to transcribe the show.</p>
-  <p>If you use it, the questions you type, the page you asked from, and a random ID stored in your browser (so a conversation can continue) go to Castmagic. We can read those conversations, and we use them to learn what listeners want to know. If the chat ever asks for your email address, giving it is optional; we would use it only to reply to you, and you can ask us to delete it. Please don't type anything private into the chat.</p>
-
-  <h2>Unsubscribing</h2>
+{CHAT_SECTION}  <h2>Unsubscribing</h2>
   <p>Every email we send has an unsubscribe link at the bottom. Click it and you are off the list. If you would rather have your address deleted, write to us at the address below and we will remove it.</p>
 
   <h2>Other services you may meet</h2>
   <ul>
     <li>The site is hosted on GitHub Pages. Like any web host, it receives your IP address when your browser loads a page.</li>
-    <li>The episode player on each case page comes from RSS.com, the "Where to listen" page is on Taplink, the support page is on Ko-fi, and the chat on case file pages is run by Castmagic. When you use them you are on their sites, under their own privacy policies.</li>
+    <li>The episode player on each case page comes from RSS.com, the "Where to listen" page is on Taplink, and the support page is on Ko-fi{CHAT_SERVICES}. When you use them you are on their sites, under their own privacy policies.</li>
   </ul>
 
   <h2>Contact</h2>
@@ -628,6 +624,19 @@ PRIVACY_BODY = """<main class="legal" id="main">
   <p class="back-bottom"><a class="back-btn" href="{HOME}">&larr; Back to Precision &amp; Instinct</a></p>
 </main>
 """
+
+
+
+CHAT_SECTION_HTML = '  <h2>The "Ask Precision &amp; Instinct" chat</h2>\n  <p>Each case file page has a chat button in the bottom-left corner. It answers questions using only what was said in our episodes. It is run by Castmagic, the service we use to transcribe the show.</p>\n  <p>If you use it, the questions you type, the page you asked from, and a random ID stored in your browser (so a conversation can continue) go to Castmagic. We can read those conversations, and we use them to learn what listeners want to know. If the chat ever asks for your email address, giving it is optional; we would use it only to reply to you, and you can ask us to delete it. Please don\'t type anything private into the chat.</p>\n\n'
+CHAT_SERVICES_HTML = ", and the chat on case file pages is run by Castmagic"
+
+
+def privacy_body(conf, home):
+    """The privacy text; the chat paragraphs appear only while audience_chat is enabled in site-config.json."""
+    on = bool((conf.get("audience_chat") or {}).get("enabled"))
+    body = PRIVACY_BODY.replace("{CHAT_SECTION}", CHAT_SECTION_HTML if on else "")
+    body = body.replace("{CHAT_SERVICES}", CHAT_SERVICES_HTML if on else "")
+    return body.replace("{HOME}", home)
 
 
 def build_privacy(conf, preview):
@@ -666,7 +675,7 @@ def build_privacy(conf, preview):
 <body>
 
 {nav}
-{PRIVACY_BODY.replace('{HOME}', home)}
+{privacy_body(conf, home)}
 <div class="wrap legal-foot">
   <footer>
     <p class="show-line">Precision &amp; Instinct with Simone Valdez and Eli Marchetti</p>{footer_lines(prefix, preview)}
