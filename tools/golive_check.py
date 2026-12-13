@@ -60,6 +60,17 @@ if "MAILING ADDRESS GOES HERE" in tmpl:
     else:
         notes.append(msg + " (the signup form itself does not need it)")
 
+# 3b. the "Ask Precision & Instinct" chat: on every case page, and nowhere else
+ac = conf.get("audience_chat") or {}
+if ac.get("enabled"):
+    for f in built:
+        on_case = f.parent.parent.name == "cases"
+        has = "app.castmagic.io/audience/widget.js" in f.read_text(encoding="utf-8")
+        if on_case and not has:
+            problems.append("%s is missing the chat (rebuild with tools/build_site.py)" % f.relative_to(ROOT))
+        if not on_case and has:
+            problems.append("%s carries the chat, which belongs on case pages only" % f.relative_to(ROOT))
+
 # 4. sitemap
 sm = read("sitemap.xml")
 want = len(cases) + 2   # home + every case + /privacy/
